@@ -30,13 +30,13 @@ Where $Z_d$ is a membership matrix. As an example, let's say we have two bonds a
 
 $$
 Z_{\rm class}=
-\begin{pmatrix}1&0\\1&0\\0&1\end{pmatrix},
+\begin{pmatrix} 1 & 0 \\\\ 1 & 0 \\\\ 0 & 1 \end{pmatrix},
 \qquad
 Z_{\rm class}^\top u=
-\begin{pmatrix}u_A+u_B\\u_C\end{pmatrix},
+\begin{pmatrix} u_A+u_B \\\\ u_C \end{pmatrix},
 \qquad
 Z_{\rm class}Z_{\rm class}^\top=
-\begin{pmatrix}1&1&0\\1&1&0\\0&0&1\end{pmatrix}
+\begin{pmatrix} 1 & 1 & 0 \\\\ 1 & 1 & 0 \\\\ 0 & 0 & 1 \end{pmatrix}
 $$
 
 
@@ -54,8 +54,7 @@ $$
 For any group of size $n_g$, the squared total satisfies
 
 $$
-n_g\sum_{i\in g}u_i^2-\left(\sum_{i\in g}u_i\right)^2
-=\sum_{\substack{i<j\\i,j\in g}}(u_i-u_j)^2\geq0
+n_g\sum_{i\in g}u_i^2-\left(\sum_{i\in g}u_i\right)^2 =\sum_{\substack{i < j \\ i,j \in g}}(u_i-u_j)^2\geq0
 $$
 
 Replacing each squared total by its upper bound and collecting the coefficients of $u_i^2$ gives
@@ -78,10 +77,9 @@ f^\top u-\tfrac12u^\top Ru
 $$
 
 Maximizing the lower bound in optimal growth rate gives (problem is separable for each $u_i$)
+
 $$
-\displaystyle
-\widetilde w_i=\frac{\mu_i}{\sigma_i^2}\,
-\frac{1}{1+\sum_d\alpha_d(n_{d,i}-1)}
+\displaystyle \widetilde w_i=\frac{\mu_i}{\sigma_i^2}\, \frac{1}{1+\sum_d\alpha_d(n_{d,i}-1)}
 $$
 
 This provides a easy way to penalize for groups with similar correlations; with the previous example, we would decrease the allocation in bonds by $\frac{1}{2}$ with $\alpha \rightarrow 1$ - it is a intuitive solution to penalize by how many assets are in the same group; this formula just generalized the intuition.
