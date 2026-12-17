@@ -96,7 +96,7 @@ As before, each instrument belongs to one group in each dimension. The correlati
 
 $$
 R=\alpha_0 I+\sum_{k=1}^{d_1}\alpha_k Z_kZ_k^\top,
-\qquad \alpha_0=1-\sum_{k=1}^{d_1}\alpha_k>0.
+\qquad \alpha_0=1-\sum_{k=1}^{d_1}\alpha_k>0
 $$
 
 For the second set, $Y_\ell^\top u$ lists the total positions in each group. In the previous example this would give $\|Y_\ell^\top u\|^2=(u_A+u_B)^2+u_C^2$. A way to optimize growth rate with this penalty is to write:
